@@ -1,4 +1,3 @@
-<h1>Quick start</h1>
 <h2>Requirements</h2>
 This toolbox has been designed using the following configuration:
 
