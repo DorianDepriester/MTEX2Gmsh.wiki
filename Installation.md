@@ -1,4 +1,3 @@
-<h1>Installation guide</h1>
 <h2>Single use</h2>
 
 For a single use, the easiest way to use the MTEX2Gmsh toolbox is to add the corresponding files to your working directory.
