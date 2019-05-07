@@ -66,4 +66,4 @@ To retrieve the properties of each grain (phase and crystalline orientation), ta
 
 This file is intended to be loaded in your favorite FEM solver in order to assign the local properties. See the documentation of the FEM solver about it.
 
-  [1]: https://osf.io/de6ru/wiki/Meshing/
+  [1]: https://github.com/DorianDepriester/mtex2Gmsh/wiki/Meshing
