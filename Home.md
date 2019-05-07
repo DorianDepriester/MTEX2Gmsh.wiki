@@ -64,6 +64,6 @@ To retrieve the properties of each grain (phase and crystalline orientation), ta
 
     exportGrainProps(G,'small.csv');
 
-This file is intended to be loaded in your favorite FEM solver in order to assign the local properties. See the documentation of the FEM solver about it.
+This file is intended to be loaded in your favorite FEM solver in order to assign the local properties. See the documentation of the FEM solver about it. Abaqus users may have a look on the [MTEX2Abaqus](https://github.com/DorianDepriester/mtex2Gmsh/tree/master/MTEX2Abaqus).
 
   [1]: https://github.com/DorianDepriester/mtex2Gmsh/wiki/Meshing
