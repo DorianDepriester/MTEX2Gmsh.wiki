@@ -10,7 +10,7 @@ However, it may work on newer versions of the aforementioned softwares/packages.
 
 <h2>Installation</h2>
 
-Just add the root files to your working directory.
+Just add the root files to your working directory. Alternatively, you can add it to your [Matlab path](https://github.com/DorianDepriester/mtex2Gmsh/wiki/Installation).
 
 <h2>Pre-processing</h2>
 <h3>Load EBSD data</h3>
@@ -23,7 +23,7 @@ Read the [MTEX manual](https://mtex-toolbox.github.io/files/doc/EBSDAnalysis.htm
 
 <h3> Reconstruct grains </h3>
 
-Then, the grains must be computed from EBSD data using the calcGrains function. eg:
+Then, the grains must be computed from EBSD data using the calcGrains function. e.g.:
 
     grains=calcGrains(ebsd);
 
