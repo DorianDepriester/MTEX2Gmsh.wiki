@@ -1,4 +1,4 @@
-The .geo file is self consistent, that is it contains all the required options for meshing (characteristic length, element type etc.). This allows to easily reproduce the meshes from a given geometry. As a result, all the meshing conditions should be specified when creating the .geo file (although one can easily change them "by hand" from a text editor).
+The .geo file is self consistent, for it contains all the required options for meshing (characteristic length, element type etc.). This allows to easily reproduce the meshes from a given geometry. As a result, all the meshing conditions should be specified when creating the .geo file (although one can easily change them "by hand" from a text editor).
 
 Gmsh can be launch outside the MATLAB scope to read the .geo file. Alternatively, one can run Gmsh within MATLAB using the following command:
 
