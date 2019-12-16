@@ -15,7 +15,7 @@ Just add the root files to your working directory. Alternatively, you can add it
 <h2>Pre-processing</h2>
 <h3>Load EBSD data</h3>
 
-First, EBSD data must be loaded into the Matlab environment. For instance, the following command loads the example dataset, provided by MTEX, called "small" in the variable named "ebsd":
+First, EBSD data must be loaded into the Matlab environment. For instance, the following command loads the example dataset, provided by MTEX, called "small" in the variable named `ebsd`:
 
     mtexdata small
     
@@ -27,12 +27,12 @@ Then, the grains must be computed from EBSD data using the calcGrains function. 
 
     grains=calcGrains(ebsd);
 
-Here, the variable grains is a variable of class grain2d.
+Here, the variable `grains` is an object of class `grain2d`.
 
 <h2>Mesh generation</h2>
 <h3>Compute the grain geometries</h3>
 
-The grain variable can be used to construct an object of class gmshGeo:
+This object can be used to construct an object of class `gmshGeo`:
 
     G=gmshGeo(grains);
 
@@ -40,14 +40,14 @@ The latter fully describes the grain geometries and their intrinsic properties (
 
 <h3>Export the grain geometries</h3>
 
-The geometry stored in the variable G must be exported into a Gmsh-readable format (.geo file):
+The geometry stored in the variable `G` must be exported into a Gmsh-readable format (`.geo` file):
 
     savegeo(G,'small.geo');
     
-Note that the meshing conditions (e.g. element size or type) are defined at this step. Read the ["meshing" topic][1] for further informations.
+Note that the meshing conditions (e.g. element size or type) are defined at this step. Read the ["meshing" topic][1] for further details.
     
 <h3>Mesh the geometry</h3>
-The following command open the file named small.geo with Gmsh and save the mesh to the specified format (Abaqus INP here):
+The following command opens the file named `small.geo` with Gmsh and saves the mesh to the specified format (Abaqus INP here):
 
     Gmsh('small.geo','inp')
 
