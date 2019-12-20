@@ -47,9 +47,12 @@ The geometry stored in the variable `G` must be exported into a Gmsh-readable fo
 Note that the meshing conditions (e.g. element size or type) are defined at this step. Read the ["meshing" topic][1] for further details.
     
 <h3>Mesh the geometry</h3>
-The following command opens the file named `small.geo` with Gmsh and saves the mesh to the specified format (Abaqus INP here):
+
+Provided that you have already added Gmsh to your [`PATH`](https://stackoverflow.com/questions/27696626/how-to-add-a-program-in-this-case-gmsh-to-the-path), the following command opens the file named `small.geo` with Gmsh and saves the mesh to the specified format (Abaqus INP here):
 
     Gmsh('small.geo','inp')
+
+Alternatively, you can open the file from the graphical interface of Gmsh.
 
 Here is an example of mesh with constant element size:
 
