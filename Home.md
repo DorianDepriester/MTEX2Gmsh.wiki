@@ -3,8 +3,8 @@
 This toolbox has been designed using the following configuration:
 
  - MATLAB R2013b 
- - The [MTEX toolbox](https://mtex-toolbox.github.io/) v 5.0.3 
- - [Gmsh](http://gmsh.info/) 3.0.7
+ - The [MTEX toolbox](https://mtex-toolbox.github.io/) v 5.1.1 
+ - [Gmsh](http://gmsh.info/) 4.4.1
 
 However, it may work on newer versions of the aforementioned softwares/packages.
 
