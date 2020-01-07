@@ -4,7 +4,7 @@ The meshing procedure is run with the following command:
 
 This command will: 
 1. convert the geometry defined by the variable `G` (of class `gmshGeo`) into a temporary Gmsh-readable file;
-2. open with file with Gmsh;
+2. open this file with Gmsh;
 3. mesh the geometry;
 4. save the mesh at the specified location;
 5. delete the temporary file.
