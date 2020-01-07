@@ -15,13 +15,13 @@ The default penalty distance is one tenth of the EBSD resolution. It can be over
     G.segments=simplify(G,5);
 
 
-<h2>Add a surrounding medium</h2>
+## Add a surrounding medium
 
 One may want to embed the ROI into a prismatic surrounding medium, for instance to evaluate the local behavior of the ROI when surrounded by an homogenized material.
 
-The following command creates a surrounding box of size $dx\times dy\times dz$ (the ROI is centered along $x$ and $y$):
+The following command creates a surrounding box of size *dX* x *dY* x *dZ* (the ROI is centered along X and Y):
 
-    mesh(G,'filename.inp','Medium',[dx dy dz]);
+    mesh(G,'filename.inp','Medium',[dX dY dZ]);
     
 The mesh in the medium is composed of tetrahedrons.
     
@@ -35,9 +35,9 @@ results in:
 ![Adding a surrounding medium](https://user-images.githubusercontent.com/7643875/57289333-7673b300-70bb-11e9-9466-ad20af8bac99.png)
 
 
-The element size is increasing with increasing distance from the ROI. To set the element size at the borders of the medium equal to $S$, use the following command:
+The element size is increasing with increasing distance from the ROI. To set the element size at the borders of the medium equal to *S*, use the following command:
 
-    mesh(G,'filename.inp','Medium',[dx dy dz],'mediumElementSize',S);
+    mesh(G,'filename.inp','Medium',[dX dY dZ],'mediumElementSize',S);
     
 For instance,
 
