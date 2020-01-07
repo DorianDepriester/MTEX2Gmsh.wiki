@@ -6,7 +6,7 @@ This toolbox has been designed using the following configuration:
  - The [MTEX toolbox](https://mtex-toolbox.github.io/) v 5.1.1 
  - [Gmsh](http://gmsh.info/) 4.4.1
 
-However, it may work on newer versions of the aforementioned softwares/packages.
+However, it may work on newer versions of the aforementioned softwares/packages. It has been tested on Windows 7 and Windows 10 platforms.
 
 <h2>Installation</h2>
 
@@ -38,31 +38,17 @@ This object can be used to construct an object of class `gmshGeo`:
 
 The latter fully describes the grain geometries and their intrinsic properties (phase name and mean orientation).
 
-<h3>Export the grain geometries</h3>
-
-The geometry stored in the variable `G` must be exported into a Gmsh-readable format (`.geo` file):
-
-    savegeo(G,'small.geo');
-    
-Note that the meshing conditions (e.g. element size or type) are defined at this step. Read the ["meshing" topic][1] for further details.
-    
 <h3>Mesh the geometry</h3>
 
-Provided that you have already added Gmsh to your [`PATH`](https://stackoverflow.com/questions/27696626/how-to-add-a-program-in-this-case-gmsh-to-the-path), the following command opens the file named `small.geo` with Gmsh and saves the mesh to the specified format (Abaqus INP here):
+Provided that you already have added Gmsh to your [`PATH`](https://stackoverflow.com/questions/27696626/how-to-add-a-program-in-this-case-gmsh-to-the-path), the following command runs Gmsh within Matlab for meshing the geometry, then saves the mesh in the requested format:
 
-    Gmsh('small.geo','inp')
+    mesh(G,'small.inp')
 
-Alternatively, you can open the file from the graphical interface of Gmsh.
+Alternatively, you can save the geometry into a mesh-readable file (.geo), then open it with Gmsh outside Matlab. For further details and options, see the [mesh section](https://github.com/DorianDepriester/mtex2Gmsh/wiki/Meshing) of the Wiki.
 
 Here is an example of mesh with constant element size:
 
 ![Mesh with constant element size](https://user-images.githubusercontent.com/7643875/57288918-b8e8c000-70ba-11e9-8a23-e2f47fc7242f.png)
-
-
-<h3>Alternative: mesh the geometry on-the-fly</h3>
-Instead of first exporting the geometry in a .geo file, then meshing it (as detailed above), one can do both at the same time using the mesh() method:
-
-    mesh(G,'small.inp');
 
 <h3>Export the grain properties</h3>
 
