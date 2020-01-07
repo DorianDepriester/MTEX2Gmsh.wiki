@@ -8,18 +8,18 @@ Gmsh will then read the .geo file, mesh the volumes and export the mesh into the
 
 <h2>Element size</h2>
 <h3>Constant size</h3>
-By default, the element size is set to be approximately equal to the EBSD resolution. It can be set using the optional ('ElementSize',<value>) pair of arguments, eg:
+By default, the element size is set to be approximately equal to the EBSD resolution. It can be set using the optional ('ElementSize',value) pair of arguments, eg:
 
     savegeo(G,'small.geo','ElementSize',50)
 
 ![Mesh with constant element size](https://user-images.githubusercontent.com/7643875/57288918-b8e8c000-70ba-11e9-8a23-e2f47fc7242f.png)
 
 <h3>Size gradient</h3>
-The element size can be set as an increasing function with increasing distance from the grain boundaries. For instance, the following command set the local element size to be equal to s=s0+k.d:
+The element size can be set as an increasing function with increasing distance from the grain boundaries. For instance, the following command sets the local element size to be equal to s=s0+k.d:
 
     savegeo(G,'small.geo','ElementSize',s0,'gradient',k);
 
-where s0 is the size at grain boundaries, k is the slope and d is the euclidean distance from the closest grain boundary.
+where s0 is the element size at grain boundaries, k is the slope and d is the euclidean distance from the closest grain boundary.
 
 ![Mesh with size gradient](https://user-images.githubusercontent.com/7643875/57290884-a1abd180-70be-11e9-8383-8675d1221f93.png)
 
