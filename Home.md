@@ -59,7 +59,10 @@ Here is an example of mesh with constant element size:
 ![Mesh with constant element size](https://user-images.githubusercontent.com/7643875/57288918-b8e8c000-70ba-11e9-8a23-e2f47fc7242f.png)
 
 
+<h3>Alternative: mesh the geometry on-the-fly</h3>
+Instead of first exporting the geometry in a .geo file, then meshing it (as detailed above), one can do both at the same time using the mesh() method:
 
+    mesh(G,'small.inp');
 
 <h3>Export the grain properties</h3>
 
