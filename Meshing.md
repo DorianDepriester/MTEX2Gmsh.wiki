@@ -1,4 +1,3 @@
-## Basic use
 The meshing procedure is run with the following command:
 
     mesh(G,file)
