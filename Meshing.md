@@ -9,7 +9,12 @@ This command will:
 4. save the mesh at the specified location;
 5. delete the temporary file.
 
-The file format is automatically defined, depending on its extension (see the [here](http://gmsh.info/doc/texinfo/gmsh.html#Command_002dline-options) for the full list of Gmsh-compatible output formats). 
+The output file format is automatically defined, depending on its extension (see the [here](http://gmsh.info/doc/texinfo/gmsh.html#Command_002dline-options) for the full list of Gmsh-compatible output formats). 
+
+## Prerequities
+This function only works if Gmsh belongs to your `PATH`. Check out [this thread](https://stackoverflow.com/questions/27696626/how-to-add-a-program-in-this-case-gmsh-to-the-path) so see how to do this. 
+Alternatively, you can dump the geometry into an external file, as detailed [below](https://github.com/DorianDepriester/mtex2Gmsh/wiki/Meshing/_edit#export-the-geometry-in-an-ascii-file), then run Gmsh outside MATLAB.
+
 
 ## Setting the element sizes
 ### Constant size
@@ -31,7 +36,7 @@ where s0 is the element size at grain boundaries, k is the slope and d is the eu
 
 ### Depending on the curvature of the grain boundaries### 
 
-**Experimental!**
+⚠️ **Experimental!**
 
 The element size at grain boundaries can computed depending on their curvature. For instance, the following command use 5 nodes to describe a full circle:
 
@@ -50,6 +55,10 @@ The default element type is wedge (6-node elements). Brick elements can be used 
 ## Export the geometry in an ASCII file
 The geometry can be exported into a Gmsh-readable (and somehow human-readable) format using the following command:
 
-    savegeo(G,'file.geo',optArgs)
+    savegeo(G,'small.geo',optArgs)
 
 The optional arguments are the same as those detailed above. This function is useful if you want to run Gmsh outside MATLAB (e.g. if it does not belong to your [`PATH`](https://stackoverflow.com/questions/27696626/how-to-add-a-program-in-this-case-gmsh-to-the-path)) or if you want to keep trace of the meshing conditions.
+
+This file can open from the Graphical User Interface (GUI) of Gmsh, or from command line:
+
+    gmsh small.geo -o small.inp -3
