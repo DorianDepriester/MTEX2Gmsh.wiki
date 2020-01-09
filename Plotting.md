@@ -1,4 +1,4 @@
-<h2>Plotting the whole geometry</h2>
+## Plotting the whole geometry
 The following command plots the geometry stored in variable G, of class `gmshGeo`:
 
     plot(G)
@@ -8,10 +8,22 @@ The following command plots the geometry stored in variable G, of class `gmshGeo
 
 For the sake of consistency, the axis orientation is inherited from the [MTEX preferences][1].
 
-<h2>Plotting specific grains</h2>
-An array of grain IDs to be plotted can be passed as an optional argument, e.g.:
+## Plotting specific grains
+If you want to plot only a specific grain, or a specific range of grains, you can take easily take advantage of the linear indexing. For instance:
 
-    plot(G,[1:9])
+    G(1)
+
+will return data about the 1st grain only, whereas
+
+    G([1 2])
+
+will return data about grains numbered 1 and 2. 
+
+As a result, 
+
+    plot(G([1:9]))
+
+plots the grains 1 to 9, as illustrated below.
 
 ![Plot 1 to 9](https://user-images.githubusercontent.com/7643875/57291998-f6504c00-70c0-11e9-8cc7-8969d5443813.png)
 
