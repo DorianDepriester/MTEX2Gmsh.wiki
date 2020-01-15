@@ -3,17 +3,6 @@
 The mesh is always one element thick. Thus, its default thickness is given by the minimal element size (element size at grain boundaries if a [size-gradient](https://github.com/DorianDepriester/mtex2Gmsh/wiki/Meshing) is used). This value may be overwritten as follows:
 
     mesh(G,'small.inp','Thickness',100)
-    
-## Simplify the descriptions of grain boundaries
-
-The grain boundaries are described by series of [Bsplines](https://en.wikipedia.org/wiki/B-spline) whereas each Bspline is described by a series of knots. The geometry can be slightly lightened by removing knots which does not significantly affect the shape of the Bsplines. The [Douglas-Peucker algorithm](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm) can be used to remove those knots:
-
-    G.segments=simplify(G)
-    
-The default penalty distance is one tenth of the EBSD resolution. It can be overwritten as follows:
-
-    G.segments=simplify(G,5);
-
 
 ## Add a surrounding medium
 
