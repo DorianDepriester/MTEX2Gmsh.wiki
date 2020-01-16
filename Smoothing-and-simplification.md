@@ -26,7 +26,7 @@ The constrained [laplacian smoothing](https://en.wikipedia.org/wiki/Laplacian_sm
 
 ![smooth](https://user-images.githubusercontent.com/7643875/72358600-1ecb2400-36ed-11ea-9276-8689756595bb.png)
 
-The `smooth` method from the `gmshGeo` class uses the definition of the [the eponymous function](https://mtex-toolbox.github.io/grain2d.smooth.html) from MTEX, except that it keeps the singular points (triple junctions, corners, etc.) unchanged. Indeed, you can see that the corners are still sharp in the smoothed geometry.
+The `smooth` method from the `gmshGeo` class uses the definition of the [eponymous function](https://mtex-toolbox.github.io/grain2d.smooth.html) from MTEX, except that it keeps the singular points (triple junctions, corners, etc.) unchanged. Indeed, you can see that the corners are still sharp in the smoothed geometry.
 
 ## Simplify the geometry
 In order to simplify the description of the whole geometry, redundant vertices can be removed using a [Douglas–Peucker algorithm](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm), implemented in the `simplify` method for the `gmshGeo` class:
