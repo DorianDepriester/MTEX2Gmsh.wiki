@@ -9,7 +9,7 @@ This results in:
 
 ![grains](https://user-images.githubusercontent.com/7643875/72357535-6c469180-36eb-11ea-96b0-bfbc101f54b1.png)
 
-As you can see, the grain boundaries are heavily serrated because of the EBSD resolution. This drawback obviously also apply when constructing the `gmshGeo` object (despite the [smoothing property](https://en.wikipedia.org/wiki/B-spline#Properties) of the BSpline approximation). Indeed,
+As you can see, the grain boundaries are heavily serrated because of the hexagonal grid used for EBSD indexing. This drawback obviously also apply when constructing the `gmshGeo` object (despite the [smoothing property](https://en.wikipedia.org/wiki/B-spline#Properties) of the BSpline approximation). Indeed,
 
     G=gmshGeo(grains);	
     plot(G);
