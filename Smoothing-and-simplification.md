@@ -19,14 +19,19 @@ gives:
 ![original](https://user-images.githubusercontent.com/7643875/72358526-03f8af80-36ed-11ea-8d20-779842c17c52.png)
 
 ## Smoothing the grain boundaries
-The constrained [laplacian smoothing](https://en.wikipedia.org/wiki/Laplacian_smoothing), already implemented for objects of class `grain2d` in the MTEX toolbox, can be used for smoothing the grain boundaries.
+A _conditional smoothing_ can be applied on the grains boundaries before constructing the `gmshGeo` instance. This function acts like the [smooth function](https://mtex-toolbox.github.io/grain2d.smooth.html), provided with MTEX, except that it keeps the singular points unchanged (triple junctions, quadruple junctions, boundaries of the ROI etc).
 
-    G_smooth=smooth(G,grains);
-    plot(G_smooth)
+    grains_smooth=cond_smooth(grains);
+    plot(grains_smooth,grains_smooth.meanOrientation)
+
+![grains_smooth](https://user-images.githubusercontent.com/7643875/72617021-642f6180-3938-11ea-914e-c7e14f466039.png)
+
+This function ensures that the boundaries of the ROI keep straight. Finally, the `gmshGeo` object can be constructed from the smoothed geometry:
+
+    G_smooth=gmshGeo(grains_smooth);
+    plot(G_smooth);
 
 ![smooth](https://user-images.githubusercontent.com/7643875/72358600-1ecb2400-36ed-11ea-9276-8689756595bb.png)
-
-The `smooth` method from the `gmshGeo` class uses the definition of the [eponymous function](https://mtex-toolbox.github.io/grain2d.smooth.html) from MTEX, except that it keeps the singular points (triple junctions, corners, etc.) unchanged. Indeed, you can see that the corners are still sharp in the smoothed geometry.
 
 ## Simplify the geometry
 In order to simplify the description of the whole geometry, redundant vertices can be removed using a [Douglas–Peucker algorithm](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm), implemented in the `simplify` method for the `gmshGeo` class:
@@ -44,5 +49,6 @@ As evidenced by the figures above, the differences between the simplified geomet
     legend({'Smoothed boundaries','Simplified boundaries'})
     xlabel('Number of vertices per segment')
 
-![hist](https://user-images.githubusercontent.com/7643875/72359989-969a4e00-36ef-11ea-83c4-ccc7e97c39ee.png)
+![hist](https://user-images.githubusercontent.com/7643875/72617836-26cbd380-393a-11ea-90a8-9bdbcba1127d.png)
+
 
