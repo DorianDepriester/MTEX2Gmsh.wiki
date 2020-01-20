@@ -10,7 +10,7 @@ However, it may work on newer versions of the aforementioned softwares/packages.
 
 <h2>Installation</h2>
 
-Just add the root files to your working directory. Alternatively, you can add it to your [Matlab path](https://github.com/DorianDepriester/mtex2Gmsh/wiki/Installation).
+Run ``Install_MTEX2Gmsh'' and answer a few questions. This function helps to define the location for the Gmsh executable.
 
 <h2>Pre-processing</h2>
 <h3>Load EBSD data</h3>
