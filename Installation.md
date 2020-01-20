@@ -1,8 +1,8 @@
-<h2>Single use</h2>
+## Single use
 
 For a single use, the easiest way to use the MTEX2Gmsh toolbox is to add the corresponding files to your working directory.
 
-<h2>Add the MTEX2Gmsh directory to Matlab path</h2>
+## Add the MTEX2Gmsh directory to Matlab path
 
 After downloading the required files, add the parent folder to the Matlab path:
 
