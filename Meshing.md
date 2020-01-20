@@ -12,7 +12,8 @@ This command will:
 The output file format is automatically defined, depending on its extension (see the [here](http://gmsh.info/doc/texinfo/gmsh.html#Command_002dline-options) for the full list of Gmsh-compatible output formats). 
 
 ## Prerequities
-This function only works if Gmsh belongs to your `PATH`. Check out [this thread](https://stackoverflow.com/questions/27696626/how-to-add-a-program-in-this-case-gmsh-to-the-path) so see how to do this. 
+The `mesh` command normally works out of the box if Gmsh belongs to your `PATH`. Check out [this thread](https://stackoverflow.com/questions/27696626/how-to-add-a-program-in-this-case-gmsh-to-the-path) so see how to do this. If Gmsh is not reachable from MATLAB, you will be prompted to locate the Gmsh executable file (eg. gmsh.exe on Windows) everytime you run the `mesh` command.
+
 Alternatively, you can dump the geometry into an external file, as detailed [below](https://github.com/DorianDepriester/mtex2Gmsh/wiki/Meshing/_edit#export-the-geometry-in-an-ascii-file), then run Gmsh outside MATLAB.
 
 
