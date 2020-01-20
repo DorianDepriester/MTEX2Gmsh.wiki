@@ -10,7 +10,7 @@ However, it may work on newer versions of the aforementioned softwares/packages.
 
 <h2>Installation</h2>
 
-Run ``Install_MTEX2Gmsh'' and answer a few questions. This function helps to define the location for the Gmsh executable.
+Run ``Install_MTEX2Gmsh`` and answer a few questions. This function helps to define the location for the Gmsh executable.
 
 <h2>Pre-processing</h2>
 <h3>Load EBSD data</h3>
